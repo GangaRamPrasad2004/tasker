@@ -70,7 +70,7 @@ func (q *GetCategoriesQuery) Validate() error {
 }
 
 
-/*type DeleteCategoryPayload struct {
+type DeleteCategoryPayload struct {
 	ID uuid.UUID `param:"id" validate:"required,uuid"`
 }
 
@@ -78,4 +78,3 @@ func (p *DeleteCategoryPayload) Validate() error {
 	validate := validator.New()
 	return validate.Struct(p)
 }
-	*/
