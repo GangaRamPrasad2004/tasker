@@ -3,7 +3,7 @@ import {
   schemaWithPagination,
   ZPopulatedTodo,
   ZTodo,
- // ZTodoAttachment,
+  ZTodoAttachment,
   ZTodoStats,
 } from "@tasker/zod";
 import { initContract } from "@ts-rest/core";
@@ -128,7 +128,7 @@ export const todoContract = c.router(
       metadata: metadata,
     },
 
-   /* uploadTodoAttachment: {
+    uploadTodoAttachment: {
       summary: "Upload attachment to todo",
       path: "/todos/:id/attachments",
       method: "POST",
@@ -167,7 +167,7 @@ export const todoContract = c.router(
         }),
       },
       metadata: metadata,
-    },*/
+    },
   },
   {
     pathPrefix: "/v1",

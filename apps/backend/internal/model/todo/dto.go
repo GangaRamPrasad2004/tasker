@@ -119,7 +119,7 @@ func (p *GetTodoStatsPayload) Validate() error {
 	return nil
 }
 
-/*// ------------------------------------------------------------
+// ------------------------------------------------------------
 // Todo Attachment DTOs
 // ------------------------------------------------------------
 
@@ -155,4 +155,4 @@ func (p *GetAttachmentPresignedURLPayload) Validate() error {
 	validate := validator.New()
 	return validate.Struct(p)
 }
-	*/
+	
