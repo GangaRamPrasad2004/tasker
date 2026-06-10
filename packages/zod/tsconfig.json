@@ -12,7 +12,7 @@
     "allowJs": true, // Allow JavaScript files alongside TypeScript
     "isolatedModules": true, // Enforce module boundary rules for isolated compilation
     "verbatimModuleSyntax": true, // Preserve module import/export syntax without rewriting
-
+     "ignoreDeprecations": "5.0",
     // Strictness settings
     "strict": true, // Enable all strict type-checking options
     "noUncheckedIndexedAccess": true, // Require explicit checks for indexed properties
