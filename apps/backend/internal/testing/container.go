@@ -91,6 +91,7 @@ func SetupTestDB(t *testing.T) (*TestDB, func()) {
 		},
 		Redis: config.RedisConfig{
 			Address: "localhost:6379",
+			Password: "",
 		},
 		Auth: config.AuthConfig{
 			SecretKey: "test-secret",
